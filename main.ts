@@ -1,3 +1,6 @@
+// Writes the data2 one-liner entry to entry.txt.
+// The 1-200 character guard enforces the competition gate so an
+// overlong line fails loudly instead of being submitted.
 import { fileURLToPath } from 'node:url';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
